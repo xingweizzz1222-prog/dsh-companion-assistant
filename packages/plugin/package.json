@@ -1,0 +1,25 @@
+{
+  "name": "dsh-memory-plugin",
+  "version": "0.1.0",
+  "displayName": "dsh-Companion Assistant",
+  "description": "dsh-Companion Assistant · 为 DeepSeek Harness 提供本地记忆、用户画像与跨会话偏好管理",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": { "types": "./lib/index.d.ts", "default": "./lib/index.js" },
+    "./client": "./lib/client.js",
+    "./typert": { "types": "./lib/typert.host.d.ts", "default": "./lib/typert.host.js" },
+    "./remote": { "types": "./lib/typert.remote-client.d.ts", "default": "./lib/typert.remote-client.js" }
+  },
+  "files": ["lib/index.js", "lib/index.d.ts", "lib/client.js", "lib/typert.host.js", "lib/typert.host.d.ts", "lib/typert.remote-client.js", "lib/typert.remote-client.d.ts", "lib/typert.remote-client.d.ts.map", "lib/memory", "lib/runtime", "lib/semantic", "cordis.patch.yml", "LICENSE", "THIRD_PARTY_NOTICES.txt"],
+  "peerDependencies": {
+    "zod": "4.6.6",
+    "@deepseek-ai/cordis": "4.2.1",
+    "@deepseek-ai/dsh-typert-protocol": "0.3.0-rc.3"
+  },
+  "engines": { "dsh": "0.3.0-rc.3" },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": { "platform": "web", "inject": ["@deepseek-ai/dsh-api-remotes", "@deepseek-ai/dsh-client-ui-settings"] }
+  }
+}

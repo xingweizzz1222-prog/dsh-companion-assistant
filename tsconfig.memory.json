@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "types": [],
+    "lib": ["ES2022", "DOM"],
+    "rootDir": "packages/plugin/src/memory",
+    "outDir": "runtime/memory-core",
+    "declaration": true,
+    "noEmitOnError": true
+  },
+  "include": ["packages/plugin/src/memory/**/*.ts"]
+}

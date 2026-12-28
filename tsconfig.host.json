@@ -1,0 +1,1 @@
+{"compilerOptions":{"target":"ESNext","module":"NodeNext","strict":true,"skipLibCheck":true,"paths":{"@deepseek-ai/dsh-typert-protocol":["./typert-protocol.d.ts"]}},"files":[],"references":[{"path":"./packages/plugin"}]}

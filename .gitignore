@@ -1,0 +1,14 @@
+/runtime/
+node_modules/
+/packages/plugin/lib/
+*.tsbuildinfo
+/shim-check-generated.d.ts
+*.tgz
+*.log
+.env*
+*.sqlite*
+*.db*
+*.jsonl
+*.key
+*.pem
+.DS_Store
